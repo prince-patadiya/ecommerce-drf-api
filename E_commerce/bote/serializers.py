@@ -27,7 +27,7 @@ class ProductSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Product
-        fields = ('id', 'category', 'category_detail', 'name', 'description', 'price', 'stock', 'is_active', 'image')
+        fields = ('id', 'category', 'category_detail', 'name', 'description', 'price', 'stock', 'is_active')
 
     def validate_price(self, value):
         if value <=0:

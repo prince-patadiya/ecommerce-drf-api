@@ -1,5 +1,5 @@
-.env
 env_E/
+.env
 __pycache__/
-media/
 *.pyc
+media/

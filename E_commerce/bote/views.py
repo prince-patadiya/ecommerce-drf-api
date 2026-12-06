@@ -1,5 +1,5 @@
 from django.shortcuts import render
-from .models import Category, Product, Order, OrderItem
+from .models import Category, Product, Order
 from .serializers import CategorySerializer, ProductSerializer, OrderSerializer, RegisterSerializer
 from rest_framework import viewsets, filters
 from rest_framework.permissions import AllowAny

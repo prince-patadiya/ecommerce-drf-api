@@ -6,8 +6,8 @@ from drf_spectacular.views import SpectacularSwaggerView, SpectacularAPIView
 
 router = DefaultRouter()
 router.register('category', views.CategoryView, basename='category')
-router.register('product', views.ProductView, basename='product')
-router.register('order', views.OrderView, basename='order')
+router.register('products', views.ProductView, basename='products')
+router.register('orders', views.OrderView, basename='orders')
 
 
 urlpatterns = [
